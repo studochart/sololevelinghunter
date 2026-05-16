@@ -1,0 +1,26 @@
+{
+  "theme": {
+    "primary": "#00d1ff",
+    "secondary": "#00d1ff",
+    "accent": "#ffaa00",
+    "background": "#05080f",
+    "surface": "#070b14",
+    "ranks": {
+      "E": "#9BA3AF",
+      "D": "#4ADE80",
+      "C": "#60A5FA",
+      "B": "#A78BFA",
+      "A": "#F97373",
+      "S": "#FBBF24"
+    }
+  },
+  "typography": {
+    "titleFont": "Inter",
+    "bodyFont": "Inter",
+    "letterSpacing": 2
+  },
+  "labels": {
+    "systemTitle": "ARISE HUNTER",
+    "loadingMessage": "INITIALIZING SYSTEM..."
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "q1777659484371",
+    "title": "New Quest",
+    "description": "demo quest you need to do ",
+    "xp": 500,
+    "minLevel": 1,
+    "rank": "E",
+    "category": "Study"
+  },
+  {
+    "id": "q1777659515049",
+    "title": "New Quest",
+    "description": "demo 2",
+    "xp": 500,
+    "minLevel": 1,
+    "rank": "E",
+    "category": "Meditation"
+  }
+]
